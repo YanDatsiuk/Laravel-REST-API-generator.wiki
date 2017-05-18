@@ -1,7 +1,12 @@
+# How to generate code for your REST API project. 
+
+This page describes a process of generation scaffolded code and contains list of requirements for it.
+
+
 ## List of requirements before code generation.
 1. Install package (see package installation)
-2. Configure your project (see initial project configuration)
-3. Have ready database schema.(see database schema recommendations)
+3. Configure your project (see initial project configuration)
+4. Have ready database schema.(see database schema recommendations)
 
 ## List of steps for generation REST API project.
 1. Open your project root directory and run artisan command: `php artisan make:rest-api-project`
