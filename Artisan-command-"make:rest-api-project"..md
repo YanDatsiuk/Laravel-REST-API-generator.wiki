@@ -4,7 +4,7 @@ This page describes a process of generation scaffolded code and contains list of
 
 
 ## List of requirements before code generation.
-1. Install package (see package installation)
+1. Install package (see [package installation](https://github.com/YanDatsyuk/Laravel-REST-API-generator/wiki/Package-installation))
 3. Configure your project (see initial project configuration)
 4. Have ready database schema.(see database schema recommendations)
 
