@@ -8,6 +8,7 @@
     Xethron\MigrationsGenerator\MigrationsGeneratorServiceProvider::class,
     Tymon\JWTAuth\Providers\JWTAuthServiceProvider::class,
     L5Swagger\L5SwaggerServiceProvider::class,
+    Abhijitghogre\LaravelDbClearCommand\LaravelDbClearCommandServiceProvider::class,
 ```
 
 2. Publish all required files by vendors. Execute command: `php artisan vendor:publish`
